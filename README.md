@@ -45,6 +45,11 @@ css-projects/
 
 I am a student learning programming and web development. This repository represents my learning journey and practical coding experience.
 
+🚦 Traffic Light Project
+
+A simple Traffic Light website created using HTML and CSS.
+
+"🌐 View Live Project" (https://nancysingh50239-max.github.io/CSS-Projects/Traffic_light.html)
 📌 Future Improvements
 
 - Add more HTML and CSS projects.

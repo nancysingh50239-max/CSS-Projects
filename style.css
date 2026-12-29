@@ -1,0 +1,86 @@
+*{
+    padding:0;
+    margin:0;
+}
+h2 {
+    text-align: center;
+}
+.r {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color:red ;
+    margin: 10px auto;
+   
+}
+.y {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color:yellow ;
+    margin: 10px auto;
+   
+}
+.g {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color:green ;
+    margin: 10px auto;
+   
+}
+.box{
+    background-color: black;
+    border-radius: 15px;
+    width: 120px;
+    margin: auto;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.navbar{
+    background-color: rgb(35, 7, 91)
+}
+h1 , p {
+    color: aliceblue;
+    padding-left: 1%;
+}
+.myclass{
+    background-color: rgb(181, 197, 223);
+}
+.class{
+    background-color: rgb(35, 7, 91);
+    color: aliceblue;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+h3{
+    font-weight:500;
+    font-size: larger;
+}
+.css a {
+    color: greenyellow;
+    text-decoration: none;
+    font-size: smaller;
+    margin-bottom: 20%;
+}   
+p{
+    color: black;
+}
+ul li{
+    font-weight: 300;
+}
+.css{
+    background-color: green;
+    padding-left: 1%;
+}
+.css a:hover{
+    background-color: yellow;
+    color:green;
+}
+#myid{
+    color:white;
+    font-size: largest;
+    font-weight: 300;
+}
